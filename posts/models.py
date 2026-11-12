@@ -41,6 +41,9 @@ class Post(models.Model):
     updated = models.DateTimeField(auto_now=True, verbose_name='Время обновления')
     fixed = models.BooleanField(default=False, verbose_name='Прикреплено')
 
+    def __str__(self):
+        return self.text
+
     class Meta:
         ordering = ['-created']
         verbose_name = 'Статья'
