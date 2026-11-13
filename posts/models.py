@@ -34,7 +34,6 @@ class Classroom(models.Model):
 
 class Post(models.Model):
     title = models.CharField(max_length=255, verbose_name='Название записи')
-    slug = models.SlugField(max_length=80, unique=True, verbose_name='URL')
     description = models.TextField(verbose_name='Краткое описание')
     text = models.TextField(verbose_name='Полный текст записи')
     created = models.DateTimeField(auto_now_add=True, verbose_name='Время добавления')

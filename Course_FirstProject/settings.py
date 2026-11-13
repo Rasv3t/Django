@@ -39,7 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     # 'djangoMyapp',
     # 'djangoSecondapp',
-    'posts',
+    # 'posts',
+    'djangoLab5'
 ]
 
 MIDDLEWARE = [
