@@ -41,7 +41,8 @@ INSTALLED_APPS = [
     # 'djangoSecondapp',
     # 'posts',
     # 'djangoLab5',
-    'djangoLab54'
+    # 'djangoLab54',
+    'Laba6'
 ]
 
 MIDDLEWARE = [
