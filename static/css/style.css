@@ -137,3 +137,45 @@ table {
 @keyframes rise {
     from { opacity: 0; transform: translateY(20px); }
 }
+
+.form ul {
+    list-style: none;
+    padding: 0;
+}
+
+.form li {
+    margin: 12px 0;
+}
+
+.form input, .form select, .form textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 8px 12px;
+    color: #eee;
+    background: #1b1b2e;
+    border: 1px solid #7c4dff;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.form .helptext {
+    display: block;
+    font-size: .8rem;
+    opacity: .6;
+}
+
+.errorlist {
+    list-style: none;
+    padding: 0;
+    color: #ff6b8b;
+}
+
+.form button {
+    padding: 10px 24px;
+    color: #fff;
+    background: #7c4dff;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    font: inherit;
+}

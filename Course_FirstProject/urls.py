@@ -23,5 +23,6 @@ urlpatterns = [
 
     # path('', include('djangoSecondapp.urls')),
     # path('', include('posts.urls')),
-    path('', include('Laba6.urls')),
+    # path('', include('Laba6.urls')),
+    path('', include('Laba7.urls')),
 ]

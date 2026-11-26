@@ -42,7 +42,8 @@ INSTALLED_APPS = [
     # 'posts',
     # 'djangoLab5',
     # 'djangoLab54',
-    'Laba6'
+    # 'Laba6',
+    'Laba7'
 ]
 
 MIDDLEWARE = [

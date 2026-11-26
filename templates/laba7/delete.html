@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Удаление</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<h1>Фильмы</h1>
+<p>
+    <a href="{% url 'create_movie' %}">Главная (ModelForm)</a>
+    <a href="{% url 'unrelated_form' %}">Несвязанная форма</a>
+    <a href="{% url 'manual_create' %}">Ручное сохранение</a>
+</p>
+<div class="card">
+    <h2 class="title">Удалить фильм?</h2>
+    <p class="meta">{{ movie }}</p>
+    <form class="form" method="post">
+        {% csrf_token %}
+        <button type="submit">Да, удалить</button>
+    </form>
+    <p><a href="{% url 'create_movie' %}">Отмена</a></p>
+</div>
+</body>
+</html>
