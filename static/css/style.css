@@ -179,3 +179,35 @@ table {
     cursor: pointer;
     font: inherit;
 }
+
+.card:has(.form) {
+    max-width: 700px;
+}
+
+.form table {
+    table-layout: fixed;
+}
+
+.form th {
+    width: 35%;
+}
+
+.form input, .form select, .form textarea {
+    width: 100%;
+}
+
+.card:has(.form) {
+    max-width: 700px;
+}
+
+.form input, .form select, .form textarea {
+    width: 100%;
+}
+
+.form table {
+    table-layout: fixed;
+}
+
+.form th {
+    width: 35%;
+}
