@@ -1,6 +1,8 @@
-from django.urls import path, include
-from Django.djangoLab54 import views
+from django.urls import path
+from . import views
 
 urlpatterns = [
-
+    path('', views.index, name='index'),
+    path('departments/', views.departments, name='departments'),
+    path('employees/', views.employees, name='employees'),
 ]

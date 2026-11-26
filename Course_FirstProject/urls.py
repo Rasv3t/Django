@@ -22,5 +22,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
 
     # path('', include('djangoSecondapp.urls')),
-    path('', include('posts.urls')),
+    # path('', include('posts.urls')),
+    path('', include('Laba6.urls')),
 ]

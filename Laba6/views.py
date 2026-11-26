@@ -5,9 +5,22 @@ general_info = {
     'title': 'KIRILL CORPORATION'
 }
 
+
 def index(request):
-    departments = Department.objects.all()
-    context = [
-        {'department': departments}
-    ]
-    return render(request, 'first_table.html', context)
+    return render(request, 'laba6/index.html', general_info)
+
+
+def departments(request):
+    context = {
+        **general_info,
+        'departments': Department.objects.all(),
+    }
+    return render(request, 'laba6/departments.html', context)
+
+
+def employees(request):
+    context = {
+        **general_info,
+        'employees': Employee.objects.select_related('department'),
+    }
+    return render(request, 'laba6/employees.html', context)
